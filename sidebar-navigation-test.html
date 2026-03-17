@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✅ Sidebar Navigation Test</title>
+    <link rel="stylesheet" href="templatemo-606-string-master.css">
+    <style>
+        body {
+            padding-top: 140px;
+            min-height: 100vh;
+        }
+
+        .test-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+        }
+
+        .test-card {
+            background: var(--bg-card);
+            border: 2px solid var(--accent);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .test-card h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: var(--text-secondary);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .feature-list li:before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+
+        .code {
+            background: var(--bg-elevated);
+            padding: 1rem;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 0.85rem;
+            margin: 1rem 0;
+            color: var(--accent);
+        }
+
+        .highlight {
+            background: rgba(245, 158, 11, 0.2);
+            padding: 1rem;
+            border-left: 4px solid var(--accent);
+            border-radius: 4px;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#"><img src="images/logo.png" alt="Logo" style="height: 40px;"></a>
+            </div>
+
+            <button class="sidebar-toggle-btn" aria-label="Open Navigation">
+                MENU
+            </button>
+
+            <ul class="nav-links">
+                <button class="sidebar-close-btn" aria-label="Close Navigation">✕</button>
+
+                <li><a href="index.html">Home</a></li>
+                <li class="has-dropdown">
+                    <a href="#">Solutions</a>
+                    <ul class="dropdown">
+                        <li><a href="#">API Bridge</a></li>
+                        <li><a href="#">Algo Trading</a></li>
+                        <li><a href="#">Strategy Development</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Plans</a></li>
+                <li class="has-dropdown">
+                    <a href="#">Company</a>
+                    <ul class="dropdown">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="#">Resources</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="#" class="btn-primary">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MARKET TICKER -->
+    <div class="market-ticker">
+        <div class="ticker-container">
+            <div class="ticker-item">
+                <span class="ticker-symbol">TEST</span>
+                <span class="ticker-price">SIDEBAR</span>
+                <span class="ticker-change positive">↑ NAVIGATION</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- TEST CONTENT -->
+    <div class="test-container">
+
+        <div class="test-card">
+            <h2>📱 Sidebar Drawer Navigation Test</h2>
+            <div class="highlight">
+                <strong style="color: var(--accent);">NEW DESIGN:</strong><br>
+                ❌ No hamburger button<br>
+                ✅ Centered logo on mobile<br>
+                ✅ Vertical "MENU" button on left edge<br>
+                ✅ Sidebar slides in from left<br>
+                ✅ Closes when clicking any link
+            </div>
+        </div>
+
+        <div class="test-card">
+            <h2>📋 Testing Instructions</h2>
+            <ul class="feature-list">
+                <li>Resize to mobile width (≤ 992px) or use DevTools</li>
+                <li>Logo should be centered in navbar</li>
+                <li>Look for vertical "MENU" button on left edge</li>
+                <li>Click "MENU" button</li>
+                <li>Sidebar slides in from left with dark overlay</li>
+                <li>"✕" close button visible in top-right of sidebar</li>
+                <li>All navigation options visible in sidebar</li>
+                <li>Click any link → sidebar closes automatically</li>
+                <li>Click overlay → sidebar closes</li>
+                <li>Click "✕" button → sidebar closes</li>
+            </ul>
+        </div>
+
+        <div class="test-card">
+            <h2>🔍 Console Output</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                Open DevTools (F12) → Console. You should see:
+            </p>
+            <div class="code">
+                ✅ Sidebar navigation initialized successfully<br>
+                📂 Sidebar opened<br>
+                📁 Sidebar closed
+            </div>
+        </div>
+
+        <div class="test-card">
+            <h2>✨ Features</h2>
+            <ul class="feature-list">
+                <li>Smooth slide-in animation from left</li>
+                <li>Dark overlay behind sidebar</li>
+                <li>Vertical toggle button always visible on left edge</li>
+                <li>Close button inside sidebar</li>
+                <li>Auto-closes when navigating</li>
+                <li>Works with dropdowns (Solutions, Company, Resources)</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script src="templatemo-606-string-scripts.js"></script>
+
+</body>
+
+</html>

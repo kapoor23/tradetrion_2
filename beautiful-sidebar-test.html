@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Beautiful Hamburger Sidebar</title>
+    <link rel="stylesheet" href="templatemo-606-string-master.css">
+    <style>
+        body {
+            padding-top: 140px;
+            min-height: 100vh;
+        }
+
+        .hero-section {
+            max-width: 1000px;
+            margin: 3rem auto;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(245, 158, 11, 0.05) 100%);
+            border-radius: 20px;
+            border: 2px solid var(--accent);
+        }
+
+        .hero-section h1 {
+            color: var(--accent);
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .feature {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+        }
+
+        .feature h3 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .feature p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#"><img src="images/logo.png" alt="Logo" style="height: 40px;"></a>
+            </div>
+
+            <button class="hamburger-menu-btn" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="has-dropdown">
+                    <a href="#">Solutions</a>
+                    <ul class="dropdown">
+                        <li><a href="#">API Bridge</a></li>
+                        <li><a href="#">Algo Trading</a></li>
+                        <li><a href="#">Strategy Development</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Plans</a></li>
+                <li class="has-dropdown">
+                    <a href="#">Company</a>
+                    <ul class="dropdown">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="#">Resources</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-cta-mobile">
+                    <a href="#" class="btn-primary">Get in Touch</a>
+                </li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="#" class="btn-primary">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div class="hero-section">
+        <h1>✨ Beautiful Hamburger Sidebar</h1>
+
+        <div class="features">
+            <div class="feature">
+                <h3>🎯 Single Close Button</h3>
+                <p>Only one X button - the hamburger itself transforms to X. No redundant close buttons!</p>
+            </div>
+
+            <div class="feature">
+                <h3>🎨 Premium Design</h3>
+                <p>Gradient background, accent borders, smooth animations, and beautiful hover effects</p>
+            </div>
+
+            <div class="feature">
+                <h3>📱 Perfect Alignment</h3>
+                <p>Proper spacing, typography, and visual hierarchy throughout the sidebar</p>
+            </div>
+
+            <div class="feature">
+                <h3>✨ Enhanced CTA</h3>
+                <p>"Get in Touch" button with accent color, shadow, and hover lift effect</p>
+            </div>
+
+            <div class="feature">
+                <h3>🎭 Smooth Animations</h3>
+                <p>Cubic bezier transitions, hover states with accent line, and smooth slide-in</p>
+            </div>
+
+            <div class="feature">
+                <h3>📍 Smart Dropdowns</h3>
+                <p>Nested navigation styled perfectly with indentation and subtle backgrounds</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 3rem; padding: 2rem; background: rgba(0,0,0,0.3); border-radius: 12px;">
+            <h3 style="color: var(--accent); margin-bottom: 1rem;">Test Now:</h3>
+            <ol style="color: var(--text-secondary); line-height: 2;">
+                <li>Press F12, resize to mobile (< 992px)</li>
+                <li>Click hamburger (☰) → transforms to X</li>
+                <li>Sidebar slides from right with premium design</li>
+                <li>Hover over items → see accent line and indent</li>
+                <li>Click hamburger X or overlay → closes smoothly</li>
+            </ol>
+        </div>
+    </div>
+
+    <script src="templatemo-606-string-scripts.js"></script>
+
+</body>
+
+</html>

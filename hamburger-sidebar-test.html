@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍔 Hamburger Sidebar Test</title>
+    <link rel="stylesheet" href="templatemo-606-string-master.css">
+    <style>
+        body {
+            padding-top: 140px;
+            min-height: 100vh;
+        }
+
+        .test-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+        }
+
+        .test-card {
+            background: var(--bg-card);
+            border: 2px solid var(--accent);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .test-card h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .highlight {
+            background: rgba(245, 158, 11, 0.2);
+            padding: 1rem;
+            border-left: 4px solid var(--accent);
+            border-radius: 4px;
+            margin: 1rem 0;
+        }
+
+        ul li {
+            padding: 0.5rem 0;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#"><img src="images/logo.png" alt="Logo" style="height: 40px;"></a>
+            </div>
+
+            <button class="hamburger-menu-btn" aria-label="Open Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links">
+                <button class="sidebar-close-btn" aria-label="Close Navigation">✕</button>
+
+                <li><a href="index.html">Home</a></li>
+                <li class="has-dropdown">
+                    <a href="#">Solutions</a>
+                    <ul class="dropdown">
+                        <li><a href="#">API Bridge</a></li>
+                        <li><a href="#">Algo Trading</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Plans</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="#" class="btn-primary">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MARKET TICKER -->
+    <div class="market-ticker">
+        <div class="ticker-container">
+            <div class="ticker-item">
+                <span class="ticker-symbol">NEW</span>
+                <span class="ticker-price">HAMBURGER</span>
+                <span class="ticker-change positive">↑ SIDEBAR</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- TEST CONTENT -->
+    <div class="test-container">
+
+        <div class="test-card">
+            <h2>🍔 Hamburger Sidebar Navigation</h2>
+            <div class="highlight">
+                <strong style="color: var(--accent);">PERFECT DESIGN:</strong><br>
+                ✅ Logo on LEFT side<br>
+                ✅ Hamburger (☰) on RIGHT side<br>
+                ✅ Sidebar slides in from LEFT<br>
+                ✅ Hamburger animates to X when open<br>
+                ✅ Dark overlay<br>
+                ✅ Auto-closes on link click
+            </div>
+        </div>
+
+        <div class="test-card">
+            <h2>📱 Test Instructions</h2>
+            <ul>
+                <li>✅ Resize to mobile (≤ 992px)</li>
+                <li>✅ Logo should be on left</li>
+                <li>✅ Hamburger (☰) should be on right</li>
+                <li>✅ Click hamburger → animates to X</li>
+                <li>✅ Sidebar slides in from left</li>
+                <li>✅ Dark overlay appears</li>
+                <li>✅ Click any link → sidebar closes</li>
+                <li>✅ Click overlay → sidebar closes</li>
+                <li>✅ Click X → sidebar closes</li>
+            </ul>
+        </div>
+
+        <div class="test-card">
+            <h2>✨ Features</h2>
+            <ul>
+                <li>Traditional hamburger icon (3 lines)</li>
+                <li>Smooth animation to X</li>
+                <li>Sidebar slides from left</li>
+                <li>Logo stays in normal position</li>
+                <li>Close button (✕) inside sidebar</li>
+                <li>Dropdowns work</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script src="templatemo-606-string-scripts.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Center | Algoriton</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="templatemo-606-string-master.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="nav-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <a href="#"><img src="images/logo.png" alt="Algoriton Logo"></a>
+    </div>
+
+    <!-- Hamburger Menu Button -->
+    <button class="hamburger-menu-btn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links">
+
+      <li><a href="index.html">Home</a></li>
+
+      <li class="has-dropdown">
+        <a href="#">Solutions</a>
+        <ul class="dropdown">
+          <li><a href="api-bridge.html">API Bridge Automation</a></li>
+          <li><a href="algo-trading.html">Algorithmic Trading</a></li>
+          <li><a href="strategy-development.html">Strategy Development</a></li>
+        </ul>
+      </li>
+
+      <li><a href="apipricing.html">Plans</a></li>
+
+      <li class="has-dropdown">
+        <a href="#">Company</a>
+        <ul class="dropdown">
+          <li><a href="about-us.html">Our Company</a></li>
+          <li><a href="blog.html">Insights & Blogs</a></li>
+          <li><a href="contact-us.html">Get in Touch</a></li>
+        </ul>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="#">Resources</a>
+        <ul class="dropdown">
+          <li><a href="help-center.html">Help Center</a></li>
+          <li><a href="disclaimer.html">Legal Disclaimer</a></li>
+          <li><a href="grievance.html">Grievance Support</a></li>
+          <li><a href="SEBI-ALGORULES.pdf" download>SEBI Circular</a></li>
+          <li><a href="payment.html">Make a Payment</a></li>
+        </ul>
+      </li>
+
+    </ul>
+
+    <!-- CTA Button -->
+    <div class="nav-cta">
+      <a href="#" class="btn-primary" data-bs-toggle="modal" data-bs-target="#inquiryModal">Get in Touch</a>
+    </div>
+
+  </div>
+</header>
+
+<!-- MARKET TICKER -->
+<div class="market-ticker">
+  <div class="ticker-container">
+    <div class="ticker-item">
+      <span class="ticker-symbol">NIFTY 50</span>
+      <span class="ticker-price">23,456.50</span>
+      <span class="ticker-change positive">↑ +145.30 (+0.62%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">SENSEX</span>
+      <span class="ticker-price">77,890.25</span>
+      <span class="ticker-change positive">↑ +456.75 (+0.59%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">GOLD</span>
+      <span class="ticker-price">₹7,234.50</span>
+      <span class="ticker-change negative">↓ -45.00 (-0.62%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">USD/INR</span>
+      <span class="ticker-price">83.45</span>
+      <span class="ticker-change positive">↑ +0.12 (+0.14%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">CRUDE OIL</span>
+      <span class="ticker-price">$89.25</span>
+      <span class="ticker-change negative">↓ -2.15 (-2.35%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">BITCOIN</span>
+      <span class="ticker-price">$45,678.90</span>
+      <span class="ticker-change positive">↑ +1,234.56 (+2.77%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">SILVER</span>
+      <span class="ticker-price">₹914.25</span>
+      <span class="ticker-change positive">↑ +12.50 (+1.38%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">TESLA</span>
+      <span class="ticker-price">$245.30</span>
+      <span class="ticker-change positive">↑ +9.21 (+3.90%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+
+    <!-- Duplicate for seamless loop -->
+    <div class="ticker-item">
+      <span class="ticker-symbol">NIFTY 50</span>
+      <span class="ticker-price">23,456.50</span>
+      <span class="ticker-change positive">↑ +145.30 (+0.62%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">SENSEX</span>
+      <span class="ticker-price">77,890.25</span>
+      <span class="ticker-change positive">↑ +456.75 (+0.59%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">GOLD</span>
+      <span class="ticker-price">₹7,234.50</span>
+      <span class="ticker-change negative">↓ -45.00 (-0.62%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">USD/INR</span>
+      <span class="ticker-price">83.45</span>
+      <span class="ticker-change positive">↑ +0.12 (+0.14%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">CRUDE OIL</span>
+      <span class="ticker-price">$89.25</span>
+      <span class="ticker-change negative">↓ -2.15 (-2.35%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">BITCOIN</span>
+      <span class="ticker-price">$45,678.90</span>
+      <span class="ticker-change positive">↑ +1,234.56 (+2.77%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">SILVER</span>
+      <span class="ticker-price">₹914.25</span>
+      <span class="ticker-change positive">↑ +12.50 (+1.38%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+    <div class="ticker-item">
+      <span class="ticker-symbol">TESLA</span>
+      <span class="ticker-price">$245.30</span>
+      <span class="ticker-change positive">↑ +9.21 (+3.90%)</span>
+      <div class="ticker-separator"></div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>●</span> 24/7 Support
+      </div>
+      <h1>Help Center<br>
+        <span class="highlight">Your Questions Answered</span>
+      </h1>
+      <p class="hero-description">
+        Find answers to common questions about our services, trading platforms, and support options.
+      </p>
+      <div class="hero-buttons">
+        <a href="#faqs" class="btn-primary">Browse FAQs →</a>
+        <a href="contact-us.html" class="btn-secondary">Contact Support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="faqs">
+  <div class="section-container">
+    <div class="section-header">
+      <div class="section-label">FAQs</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-description">
+        Get instant answers to your most common questions.
+      </p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>What is algorithmic trading?</h3>
+        <p>Algorithmic trading uses computer programs to execute trades automatically based on predefined criteria, reducing human error and emotion.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Do you provide demo accounts?</h3>
+        <p>Yes, we offer demo accounts for you to test our platforms and strategies without risking real money.</p>
+      </div>
+      <div class="feature-card">
+        <h3>How secure is my data?</h3>
+        <p>We use industry-standard encryption and security measures to protect your personal and trading information.</p>
+      </div>
+      <div class="feature-card">
+        <h3>What brokers do you support?</h3>
+        <p>We support 13+ major brokers including Zerodha, Upstox, Angel One, and international brokers.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Can I customize strategies?</h3>
+        <p>Absolutely! We offer custom strategy development tailored to your specific trading requirements.</p>
+      </div>
+      <div class="feature-card">
+        <h3>What are your support hours?</h3>
+        <p>Our support team is available 24/7 to assist you with any questions or technical issues.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="section-container cta-content">
+    <h2>Still Need Help?</h2>
+    <p>Our expert team is ready to assist you with personalized support.</p>
+    <a href="#" class="btn-primary" data-bs-toggle="modal" data-bs-target="#inquiryModal">Get in Touch →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <img src="images/logo.png" alt="Algoriton Logo">
+        </a>
+        <p>
+          We are not a SEBI registered advisor. Algo strategies are for
+          knowledge purposes only. Consult your financial advisor before trading.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact-us.html">Contact</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Support</h4>
+        <ul class="footer-links">
+          <li><a href="help-center.html">Help Center</a></li>
+          <li><a href="payment.html">Make Payment</a></li>
+          <li><a href="grievance.html">Grievance Support</a></li>
+          <li><a href="contact-us.html">Get in Touch</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Contact</h4>
+        <ul class="footer-links">
+          <li>Noida Sector 121</li>
+          <li>Gaur City - 201309 </li>
+          <li>support@algotiton.com</li>
+          <li>9220845242</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 Algoriton AI Technologies. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal fade" id="inquiryModal" tabindex="-1" role="dialog">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">INQUIRY FORM</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Fill your details</p>
+        <form action="mailto:connect@algoriton.com" method="post" enctype="text/plain">
+          <div class="form-group">
+            <input type="text" class="form-control" name="Name" placeholder="Full Name" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" class="form-control" name="Phone" placeholder="Phone" required>
+          </div>
+          <div class="form-group">
+            <input type="email" class="form-control" name="Email" placeholder="Email" required>
+          </div>
+          <div class="form-group">
+            <input type="text" class="form-control" name="City" placeholder="Current City" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="templatemo-606-string-scripts.js"></script>
+<a href="https://wa.me/919220845242" target="_blank" class="whatsapp-float">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp" />
+</a>
+</body>
+</html>
+

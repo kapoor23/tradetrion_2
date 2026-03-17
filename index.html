@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algoriton AI Technologies | Algo Trading & API Bridge</title>
+
+  <meta name="description"
+    content="Discover advanced algorithmic trading and API bridge solutions for Indian brokers. Automate your trading strategies with our cutting-edge technology.">
+  <meta name="keywords" content="algorithmic trading, API bridge, Indian brokers, algo trading, trading automation">
+  <meta name="author" content="Algoriton AI Technologies">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="/index.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/index.html">
+  <meta property="og:title" content="Algoriton AI Technologies | Algo Trading & API Bridge">
+  <meta property="og:description"
+    content="Discover advanced algorithmic trading and API bridge solutions for Indian brokers. Automate your trading strategies with our cutting-edge technology.">
+  <meta property="og:image" content="/images/logo.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="/index.html">
+  <meta property="twitter:title" content="Algoriton AI Technologies | Algo Trading & API Bridge">
+  <meta property="twitter:description"
+    content="Discover advanced algorithmic trading and API bridge solutions for Indian brokers. Automate your trading strategies with our cutting-edge technology.">
+  <meta property="twitter:image" content="/images/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="templatemo-606-string-master.css">
+
+  <style>
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, rgba(13, 13, 13, 0.7) 0%, rgba(13, 13, 13, 0.7) 100%), url('images/188743-883619745.mp4');
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.1);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero-container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.1);
+      z-index: 0;
+    }
+
+    /* Testimonial avatars */
+    .testimonial-avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .feature-card .person-meta {
+      font-size: 13px;
+      opacity: 0.8;
+      margin-top: -4px;
+    }
+
+    /* Integration timeline */
+    .integration-flow {
+      position: relative;
+      margin-top: 24px;
+    }
+
+    .integration-flow::before {
+      content: '';
+      position: absolute;
+      left: 44px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background-image: radial-gradient(currentColor 2px, transparent 2px);
+      background-size: 2px 14px;
+      background-repeat: repeat-y;
+      opacity: 0.25;
+    }
+
+    .step {
+      position: relative;
+      display: flex;
+      gap: 16px;
+      padding: 10px 12px;
+    }
+
+    .step+.step {
+      margin-top: 6px;
+    }
+
+    .step-icon {
+      width: 56px;
+      height: 56px;
+      min-width: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+      position: relative;
+      margin-left: 16px;
+    }
+
+    .step-icon svg {
+      width: 28px;
+      height: 28px;
+      opacity: 0.9;
+    }
+
+    .step-number {
+      position: absolute;
+      right: -6px;
+      bottom: -6px;
+      background: #6c5ce7;
+      color: #fff;
+      border-radius: 999px;
+      font-size: 12px;
+      line-height: 1;
+      padding: 6px 8px;
+      box-shadow: 0 2px 8px rgba(108, 92, 231, 0.5);
+    }
+
+    .step-body {
+      margin-top: 2px;
+    }
+
+    .step-title {
+      margin: 0 0 6px;
+      font-size: 18px;
+    }
+
+    .step-text {
+      margin: 0;
+      opacity: 0.9;
+    }
+
+    .step-arrow svg {
+      width: 26px;
+      height: 26px;
+      margin: 6px 0 10px 48px;
+      stroke: currentColor;
+      opacity: 0.35;
+    }
+
+    @media (min-width: 768px) {
+      .step-title {
+        font-size: 20px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <div class="logo">
+        <a href="#"><img src="images/logo.png" alt="Algoriton Logo"></a>
+      </div>
+
+      <!-- Hamburger Menu Button (Right side) -->
+      <button class="hamburger-menu-btn" aria-label="Open Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li class="has-dropdown">
+          <a href="#">Solutions</a>
+          <ul class="dropdown">
+            <li><a href="api-bridge.html">API Bridge Automation</a></li>
+            <li><a href="algo-trading.html">Algorithmic Trading</a></li>
+            <li><a href="strategy-development.html">Strategy Development</a></li>
+          </ul>
+        </li>
+
+        <li><a href="apipricing.html">Plans</a></li>
+
+        <li class="has-dropdown">
+          <a href="#">Company</a>
+          <ul class="dropdown">
+            <li><a href="about-us.html">Our Company</a></li>
+            <li><a href="blog.html">Insights & Blogs</a></li>
+            <li><a href="contact-us.html">Get in Touch</a></li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="#">Resources</a>
+          <ul class="dropdown">
+            <li><a href="help-center.html">Help Center</a></li>
+            <li><a href="disclaimer.html">Legal Disclaimer</a></li>
+            <li><a href="grievance.html">Grievance Support</a></li>
+            <li><a href="payment.html">Make a Payment</a></li>
+          </ul>
+        </li>
+
+        <!-- Get in Touch as last item (visible only in mobile sidebar) -->
+        <li class="nav-cta-mobile">
+          <a href="contact-us.html" class="btn-primary">Get in Touch</a>
+        </li>
+
+      </ul>
+
+      <!-- CTA Button (Desktop only) -->
+      <div class="nav-cta">
+        <a href="contact-us.html" class="btn-primary">Get in Touch</a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MARKET TICKER -->
+  <div class="market-ticker">
+    <div class="ticker-container">
+      <!-- Ticker Items (duplicated for seamless loop) -->
+      <div class="ticker-item">
+        <span class="ticker-symbol">NIFTY 50</span>
+        <span class="ticker-price">23,456.50</span>
+        <span class="ticker-change positive">↑ +145.30 (+0.62%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">SENSEX</span>
+        <span class="ticker-price">77,890.25</span>
+        <span class="ticker-change positive">↑ +456.75 (+0.59%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">GOLD</span>
+        <span class="ticker-price">₹7,234.50</span>
+        <span class="ticker-change negative">↓ -45.00 (-0.62%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">USD/INR</span>
+        <span class="ticker-price">83.45</span>
+        <span class="ticker-change positive">↑ +0.12 (+0.14%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">CRUDE OIL</span>
+        <span class="ticker-price">$89.25</span>
+        <span class="ticker-change negative">↓ -2.15 (-2.35%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">BITCOIN</span>
+        <span class="ticker-price">$45,678.90</span>
+        <span class="ticker-change positive">↑ +1,234.56 (+2.77%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">SILVER</span>
+        <span class="ticker-price">₹914.25</span>
+        <span class="ticker-change positive">↑ +12.50 (+1.38%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">TESLA</span>
+        <span class="ticker-price">$245.30</span>
+        <span class="ticker-change positive">↑ +9.21 (+3.90%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+
+      <!-- Duplicate for seamless scrolling loop -->
+      <div class="ticker-item">
+        <span class="ticker-symbol">NIFTY 50</span>
+        <span class="ticker-price">23,456.50</span>
+        <span class="ticker-change positive">↑ +145.30 (+0.62%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">SENSEX</span>
+        <span class="ticker-price">77,890.25</span>
+        <span class="ticker-change positive">↑ +456.75 (+0.59%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">GOLD</span>
+        <span class="ticker-price">₹7,234.50</span>
+        <span class="ticker-change negative">↓ -45.00 (-0.62%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">USD/INR</span>
+        <span class="ticker-price">83.45</span>
+        <span class="ticker-change positive">↑ +0.12 (+0.14%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">CRUDE OIL</span>
+        <span class="ticker-price">$89.25</span>
+        <span class="ticker-change negative">↓ -2.15 (-2.35%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">BITCOIN</span>
+        <span class="ticker-price">$45,678.90</span>
+        <span class="ticker-change positive">↑ +1,234.56 (+2.77%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">SILVER</span>
+        <span class="ticker-price">₹914.25</span>
+        <span class="ticker-change positive">↑ +12.50 (+1.38%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-symbol">TESLA</span>
+        <span class="ticker-price">$245.30</span>
+        <span class="ticker-change positive">↑ +9.21 (+3.90%)</span>
+        <div class="ticker-separator"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO WITH VIDEO BACKGROUND -->
+  <section class="hero">
+    <!-- Video Background -->
+    <video autoplay muted loop class="hero-video">
+      <source src="images/188743-883619745.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Black Overlay -->
+    <div class="hero-overlay"></div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+
+        <div class="hero-badge">
+          <span>●</span> TradingView + API Bridge + Custom Strategies
+        </div>
+
+        <h1>Innovating Trading<br>
+          <span class="highlight">From Thought to Technology</span>
+        </h1>
+
+        <p class="hero-description">
+          Algoriton AI Technologies delivers advanced Algorithmic Trading,
+          API Bridge software, and custom-built strategies to help traders
+          automate, optimize, and scale with confidence.
+        </p>
+
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-value">13+</div>
+            <div class="stat-label">Broker Integrations</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">10+</div>
+            <div class="stat-label">Strategy Platforms</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">24/7</div>
+            <div class="stat-label">Support</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- VISUAL CARD -->
+      <div class="guitar-wrapper">
+        <div class="guitar-card">
+          <div class="guitar-header">
+            <span class="guitar-title">API Bridge – Core Product</span>
+          </div>
+
+          <div class="guitar-neck">
+            <p style="padding:20px; font-size:15px;">
+              Our API Bridge connects your trading strategies directly with
+              your broker account, enabling real-time automated order execution,
+              trailing stop-loss, and risk-managed trades.
+            </p>
+          </div>
+
+          <div class="guitar-footer">
+            <span class="guitar-hint">Fast • Secure • Fully Automated</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Features</div>
+        <h2 class="section-title">Our Competitive Edge</h2>
+        <p class="section-description">
+          Navigate markets smarter with our AI-powered algorithmic solutions.
+        </p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <h3>API Bridge Integration</h3>
+          <p>Connect TradingView, MT4, MT5 with 13+ brokers for instant execution.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Fast & Accurate Execution</h3>
+          <p>Automatic MIS order placement with trailing stop-loss (Intraday).</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Risk Management</h3>
+          <p>Built-in stop-loss, quantity control, and capital protection.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Strategy Development</h3>
+          <p>Custom-built strategies coded exactly as per your logic.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Trader Authorization</h3>
+          <p>Trades execute only when trader is logged into portal & broker.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Performance Tracking</h3>
+          <p>Track, analyze, and optimize your strategies continuously.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="features" id="services">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Services</div>
+        <h2 class="section-title">Algorithmic Trading Services</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>API Bridge</h3>
+          <p>Seamless connection between algo software and broker infrastructure.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>ALGO Trading</h3>
+          <p>Fully automated trade execution using predefined logic.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Auto Buy & Sell Signals</h3>
+          <p>Algorithm-based trade alerts generated by technical indicators.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Strategy Development</h3>
+          <p>MT4/MT5 indicators, expert advisors & money management systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEGRATION GUIDE -->
+  <section class="pricing" id="integration">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">How To Integrate</div>
+        <h2 class="section-title">Connecting API Bridge to Your Demat Account</h2>
+        <p class="section-description">Follow these steps to integrate API Bridge with your trading account for
+          automated operations.</p>
+      </div>
+
+      <div class="integration-flow">
+        <div class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 20c0-4 4-6 8-6s8 2 8 6" />
+            </svg>
+            <span class="step-number">1</span>
+          </div>
+          <div class="step-body">
+            <h3 class="step-title">Broker Registration</h3>
+            <p class="step-text">Choose a broker that supports API trading, open your trading account, and complete KYC
+              verification.</p>
+          </div>
+        </div>
+        <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2v20m0 0l-4-4m4 4l4-4" stroke-dasharray="3 6" stroke-width="1.5" />
+          </svg></div>
+
+        <div class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 12h18" />
+              <path d="M7 12a5 5 0 1 1 10 0" />
+              <circle cx="12" cy="17" r="2" />
+            </svg>
+            <span class="step-number">2</span>
+          </div>
+          <div class="step-body">
+            <h3 class="step-title">API Access</h3>
+            <p class="step-text">Request API access from your broker to obtain API keys, documentation, and connection
+              details.</p>
+          </div>
+        </div>
+        <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2v20m0 0l-4-4m4 4l4-4" stroke-dasharray="3 6" stroke-width="1.5" />
+          </svg></div>
+
+        <div class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="11" width="18" height="10" rx="2" />
+              <path d="M7 11V7a5 5 0 1 1 10 0v4" />
+            </svg>
+            <span class="step-number">3</span>
+          </div>
+          <div class="step-body">
+            <h3 class="step-title">Authentication</h3>
+            <p class="step-text">Use your API credentials to authenticate requests and ensure secure communication with
+              broker servers.</p>
+          </div>
+        </div>
+        <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2v20m0 0l-4-4m4 4l4-4" stroke-dasharray="3 6" stroke-width="1.5" />
+          </svg></div>
+
+        <div class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 6h16M4 12h16M4 18h10" />
+            </svg>
+            <span class="step-number">4</span>
+          </div>
+          <div class="step-body">
+            <h3 class="step-title">API Endpoints</h3>
+            <p class="step-text">Utilize endpoints for market data, order placement, and positions to interact with
+              broker infrastructure.</p>
+          </div>
+        </div>
+        <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2v20m0 0l-4-4m4 4l4-4" stroke-dasharray="3 6" stroke-width="1.5" />
+          </svg></div>
+
+        <div class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 13c3-6 15-6 18 0" />
+              <path d="M5 17h14" />
+              <circle cx="8" cy="17" r="1" />
+              <circle cx="16" cy="17" r="1" />
+            </svg>
+            <span class="step-number">5</span>
+          </div>
+          <div class="step-body">
+            <h3 class="step-title">Market Data & Orders</h3>
+            <p class="step-text">Receive real-time data, analyze signals, and place orders automatically based on your
+              algorithms.</p>
+          </div>
+        </div>
+        <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2v20m0 0l-4-4m4 4l4-4" stroke-dasharray="3 6" stroke-width="1.5" />
+          </svg></div>
+
+        <div class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 20h16" />
+              <path d="M7 20V8l10-3v15" />
+            </svg>
+            <span class="step-number">6</span>
+          </div>
+          <div class="step-body">
+            <h3 class="step-title">Execution & Management</h3>
+            <p class="step-text">Orders execute at the broker with confirmations and efficient position and risk
+              management.</p>
+          </div>
+        </div>
+        <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2v20m0 0l-4-4m4 4l4-4" stroke-dasharray="3 6" stroke-width="1.5" />
+          </svg></div>
+
+        <div class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M10 6h4v4h4v4h-4v4h-4v-4H6v-4h4z" />
+            </svg>
+            <span class="step-number">7</span>
+          </div>
+          <div class="step-body">
+            <h3 class="step-title">Position Control</h3>
+            <p class="step-text">Modify, scale, or close positions as per strategy rules with real-time monitoring.</p>
+          </div>
+        </div>
+        <div class="step-arrow"><svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2v20m0 0l-4-4m4 4l4-4" stroke-dasharray="3 6" stroke-width="1.5" />
+          </svg></div>
+
+        <div class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 3l8 4v5c0 5-3.5 9-8 9s-8-4-8-9V7l8-4z" />
+              <path d="M9.5 12l1.5 1.5L14.5 10" />
+            </svg>
+            <span class="step-number">8</span>
+          </div>
+          <div class="step-body">
+            <h3 class="step-title">Security & Risk</h3>
+            <p class="step-text">Use encryption, IP whitelisting, and risk controls to protect accounts and execution.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="features" id="testimonials">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Testimonials</div>
+        <h2 class="section-title">What Traders in India Say</h2>
+        <p class="section-description">Real experiences from Indian traders using Algoriton's API Bridge and algo
+          solutions.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card text-center">
+          <img class="testimonial-avatar img-fluid"
+            src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?q=80&w=200&h=200&fit=crop&crop=faces&auto=format"
+            alt="Rahul Sharma portrait" />
+          <h3>Rahul Sharma</h3>
+          <div class="person-meta">Mumbai</div>
+          <p>“Setup was straightforward. My TradingView alerts now trigger orders instantly with proper SL/TP. Support
+            team helped me integrate with Angel One in under a day.”</p>
+        </div>
+
+        <div class="feature-card text-center">
+          <img class="testimonial-avatar img-fluid"
+            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&h=200&fit=crop&crop=faces&auto=format"
+            alt="Priya Nair portrait" />
+          <h3>Priya Nair</h3>
+          <div class="person-meta">Bengaluru</div>
+          <p>“The risk controls and authorization checks are solid. I like that trades only fire when I’m logged in.
+            Execution quality has been consistent during market open.”</p>
+        </div>
+
+        <div class="feature-card text-center">
+          <img class="testimonial-avatar img-fluid"
+            src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=200&h=200&fit=crop&crop=faces&auto=format"
+            alt="Vikram Singh portrait" />
+          <h3>Vikram Singh</h3>
+          <div class="person-meta">Delhi</div>
+          <p>“I run two intraday strategies and a swing model. Order placement is reliable, and position management
+            updates are fast. Good documentation and responsive support.”</p>
+        </div>
+
+        <div class="feature-card text-center">
+          <img class="testimonial-avatar img-fluid"
+            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=200&h=200&fit=crop&crop=faces&auto=format"
+            alt="Ananya Gupta portrait" />
+          <h3>Ananya Gupta</h3>
+          <div class="person-meta">Pune</div>
+          <p>“Their team customized the bridge for my MT5 EA. Trailing SL and partial exits work as expected. It’s been
+            a big upgrade to my workflow.”</p>
+        </div>
+
+        <div class="feature-card text-center">
+          <img class="testimonial-avatar img-fluid"
+            src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=200&h=200&fit=crop&crop=faces&auto=format"
+            alt="Arjun Mehta portrait" />
+          <h3>Arjun Mehta</h3>
+          <div class="person-meta">Ahmedabad</div>
+          <p>“Was worried about security at first, but IP restrictions and key management gave me confidence. Order
+            confirmations are quick, and logs are clear.”</p>
+        </div>
+
+        <div class="feature-card text-center">
+          <img class="testimonial-avatar img-fluid"
+            src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=200&h=200&fit=crop&crop=faces&auto=format"
+            alt="Sneha Iyer portrait" />
+          <h3>Sneha Iyer</h3>
+          <div class="person-meta">Chennai</div>
+          <p>“Backtested signals from PineScript are now fully automated. Good balance of speed and controls. Happy with
+            the onboarding and ongoing support.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="section-container cta-content">
+      <h2>For Algo Platform & Strategy Development</h2>
+      <p>We always try to understand customer expectations.</p>
+
+      <div class="broker-logos-wrapper">
+        <div class="broker-logos" aria-label="Supported broker integrations">
+          <img alt="Angel One" src="https://i.pinimg.com/736x/3f/b1/1a/3fb11a43d86c80bd5c5885ce1422111c.jpg" />
+          <img alt="5paisa"
+            src="https://tradebrains-wp.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/02/5paisa-Logo.jpg" />
+          <img alt="Zerodha"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Zerodha_logo.svg/3840px-Zerodha_logo.svg.png" />
+          <img alt="Kotak Securities" src="https://free-images.com/or/9b0b/kotak_securities_logo_png.png" />
+          <img alt="ICICI Direct" src="https://www.icicidirect.com/images/logo.png" />
+          <img alt="HDFC Securities" src="https://transparentcapital.co.in/assets/img/HDFC-SECURITIES.jpg" />
+          <img alt="Upstox"
+            src="https://lever-client-logos.s3.us-west-2.amazonaws.com/eb7738e7-d908-42f5-97da-61b28e53ce73-1631634736627.png" />
+          <img alt="Angel One" src="https://i.pinimg.com/736x/3f/b1/1a/3fb11a43d86c80bd5c5885ce1422111c.jpg" />
+          <img alt="5paisa"
+            src="https://tradebrains-wp.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/02/5paisa-Logo.jpg" />
+          <img alt="Zerodha"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Zerodha_logo.svg/3840px-Zerodha_logo.svg.png" />
+          <img alt="Kotak Securities" src="https://free-images.com/or/9b0b/kotak_securities_logo_png.png" />
+          <img alt="ICICI Direct" src="https://www.icicidirect.com/images/logo.png" />
+          <img alt="HDFC Securities" src="https://transparentcapital.co.in/assets/img/HDFC-SECURITIES.jpg" />
+          <img alt="Upstox"
+            src="https://lever-client-logos.s3.us-west-2.amazonaws.com/eb7738e7-d908-42f5-97da-61b28e53ce73-1631634736627.png" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <img src="images/logo.png" alt="Algoriton Logo">
+          </a>
+          <p>
+            We are not a SEBI registered advisor. Algo strategies are for
+            knowledge purposes only. Consult your financial advisor before trading.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li>About Us</li>
+            <li>FAQ</li>
+            <li>Support</li>
+            <li>Disclaimer</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>Noida Sector 121</li>
+            <li>Gaur City - 201309 </li>
+            <li>support@algotiton.com</li>
+            <li>9220845242</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2025 Algoriton AI Technologies</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="inquiryModal" tabindex="-1" role="dialog" aria-labelledby="inquiryModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="inquiryModalLabel">INQUIRY FORM</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Fill your details</p>
+          <form action="mailto:jayant.thakur.digital@gmail.com" method="post" enctype="text/plain">
+            <div class="form-group">
+              <input type="text" class="form-control" name="Name" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" class="form-control" name="Phone" placeholder="Phone" required>
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-control" name="Email" placeholder="Email" required>
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-control" name="City" placeholder="Current City" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="templatemo-606-string-scripts.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var inquiryModal = new bootstrap.Modal(document.getElementById('inquiryModal'));
+      inquiryModal.show();
+    });
+  </script>
+  <a href="https://wa.me/919220845242" target="_blank" class="whatsapp-float">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp" />
+  </a>
+</body>
+
+</html>

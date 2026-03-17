@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔍 Sidebar Debug Test</title>
+    <link rel="stylesheet" href="templatemo-606-string-master.css">
+    <style>
+        body {
+            background: #0d0d0d;
+            color: #fff;
+            padding: 2rem;
+            font-family: Arial, sans-serif;
+        }
+
+        .debug-panel {
+            background: #1a1a1a;
+            border: 2px solid #f59e0b;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #f59e0b;
+        }
+
+        .instruction {
+            background: #2a2a2a;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 4px solid #f59e0b;
+        }
+
+        code {
+            background: #000;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            color: #f59e0b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🔍 Sidebar Navigation Debug Test</h1>
+
+    <div class="debug-panel">
+        <h2>Instructions:</h2>
+        <div class="instruction">
+            <strong>1. Open Browser Console (F12)</strong><br>
+            Look for these messages:<br>
+            <code>🔍 Sidebar navigation script loading...</code><br>
+            <code>Elements found: { ... }</code><br>
+            <code>✅ Sidebar navigation initialized successfully</code>
+        </div>
+
+        <div class="instruction">
+            <strong>2. Check What Elements Were Found</strong><br>
+            The console should show:<br>
+            <code>sidebarToggle: true</code><br>
+            <code>sidebarClose: true</code><br>
+            <code>navLinks: true</code><br>
+            <code>navCta: true</code>
+        </div>
+
+        <div class="instruction">
+            <strong>3. Resize to Mobile (≤ 992px)</strong><br>
+            Or use DevTools device toolbar (Ctrl+Shift+M)
+        </div>
+
+        <div class="instruction">
+            <strong>4. Look for "MENU" button on LEFT edge</strong><br>
+            It should be vertical text with orange background
+        </div>
+
+        <div class="instruction">
+            <strong>5. Click the MENU button</strong><br>
+            Console should show:<br>
+            <code>📂 Opening sidebar...</code><br>
+            <code>📂 Sidebar opened - classes added</code>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#"><img src="images/logo.png" alt="Logo" style="height: 40px;"></a>
+            </div>
+
+            <!-- Sidebar Toggle Button -->
+            <button class="sidebar-toggle-btn" aria-label="Open Navigation">
+                MENU
+            </button>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <button class="sidebar-close-btn" aria-label="Close Navigation">✕</button>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <!-- CTA Button -->
+            <div class="nav-cta">
+                <a href="#" class="btn-primary">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="debug-panel" style="margin-top: 140px;">
+        <h2>Expected Behavior:</h2>
+        <ul>
+            <li>✅ Vertical "MENU" button visible on left edge (mobile only)</li>
+            <li>✅ Logo centered in navbar</li>
+            <li>✅ Click MENU → sidebar slides from left</li>
+            <li>✅ Dark overlay appears</li>
+            <li>✅ Click overlay or ✕ → sidebar closes</li>
+        </ul>
+    </div>
+
+    <script src="templatemo-606-string-scripts.js"></script>
+
+    <script>
+        // Additional debug info
+        window.addEventListener('load', function () {
+            console.log('='.repeat(50));
+            console.log('🔧 Page fully loaded - Manual debug check:');
+            console.log('sidebar-toggle-btn exists?', !!document.querySelector('.sidebar-toggle-btn'));
+            console.log('sidebar-close-btn exists?', !!document.querySelector('.sidebar-close-btn'));
+            console.log('nav-links exists?', !!document.querySelector('.nav-links'));
+            console.log('nav-cta exists?', !!document.querySelector('.nav-cta'));
+            console.log('='.repeat(50));
+        });
+    </script>
+
+</body>
+
+</html>
